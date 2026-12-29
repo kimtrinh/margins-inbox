@@ -10,3 +10,4 @@ h2{font-size:1.35rem;margin:2rem 0 .5rem}
 li{margin:.35rem 0}
 a{color:var(--accent)}
 footer{margin-top:3rem;padding-top:1rem;padding-bottom:2.5rem;border-top:1px solid var(--rule);color:var(--soft);font-size:.9rem}
+.icon{display:block;margin-top:1.5rem;border-radius:22%;box-shadow:0 1px 6px rgba(0,0,0,.2)}
